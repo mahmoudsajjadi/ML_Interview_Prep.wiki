@@ -32,11 +32,4 @@ Here are some additional materials that can help in your interview prep:
 
 - [ML Interview Book Solution (PDF)](assets/ml_interviews_book_solution_v1.pdf)
 
----
 
-## Badges
-Badges provide useful information about the repository and its status:
-
-![GitHub stars](https://img.shields.io/github/stars/mahmoudsajjadi/ML_Interview_Prep)
-![GitHub forks](https://img.shields.io/github/forks/mahmoudsajjadi/ML_Interview_Prep)
-![GitHub license](https://img.shields.io/github/license/mahmoudsajjadi/ML_Interview_Prep)
